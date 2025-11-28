@@ -1,0 +1,5 @@
+{
+  "name": "NanoEdit",
+  "description": "A desktop-style image editor powered by Gemini 2.5 Flash Image (Nano Banana). Edit images using natural language prompts.",
+  "requestFramePermissions": []
+}
